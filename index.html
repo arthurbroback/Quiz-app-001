@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz-applikation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-blue-50 to-indigo-100 min-h-screen">
+    <div class="container mx-auto px-4 py-8 max-w-2xl">
+        <!-- Start View -->
+        <div id="start-view" class="bg-white rounded-2xl shadow-xl p-8 text-center">
+            <h1 class="text-4xl font-bold text-indigo-600 mb-4">Välkommen till Quiz!</h1>
+            <p class="text-gray-600 mb-8 text-lg">Testa dina kunskaper med 15 spännande frågor</p>
+            <button id="start-btn" class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-3 px-8 rounded-lg transition duration-200 transform hover:scale-105">
+                Starta Quiz
+            </button>
+        </div>
+
+        <!-- Quiz View -->
+        <div id="quiz-view" class="hidden bg-white rounded-2xl shadow-xl p-8">
+            <div class="mb-6">
+                <div class="flex justify-between items-center mb-2">
+                    <span id="question-number" class="text-sm font-medium text-gray-600">Fråga 1 av 15</span>
+                    <span id="score-display" class="text-sm font-medium text-indigo-600">Poäng: 0</span>
+                </div>
+                <div class="w-full bg-gray-200 rounded-full h-2">
+                    <div id="progress-bar" class="bg-indigo-600 h-2 rounded-full transition-all duration-300" style="width: 0%"></div>
+                </div>
+            </div>
+
+            <!-- Category -->
+            <div class="mb-4">
+                <span id="category" class="inline-block bg-indigo-100 text-indigo-800 text-xs font-semibold px-3 py-1 rounded-full">Kategori</span>
+            </div>
+
+            <!-- Question -->
+            <h2 id="question-text" class="text-2xl font-bold text-gray-800 mb-6">Frågan visas här</h2>
+
+            <!-- Answer Options -->
+            <div id="answer-options" class="space-y-3 mb-6">
+               
+            </div>
+
+            <!-- Feedback -->
+            <div id="feedback" class="hidden p-4 rounded-lg mb-6">
+                <p id="feedback-text" class="font-medium"></p>
+            </div>
+
+            <!-- Next Button -->
+            <button id="next-btn" class="hidden w-full bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-3 rounded-lg transition duration-200">
+                Nästa fråga
+            </button>
+        </div>
+
+        <!-- Result View -->
+        <div id="result-view" class="hidden bg-white rounded-2xl shadow-xl p-8 text-center">
+            <h2 class="text-3xl font-bold text-indigo-600 mb-6">Quiz Slutförd! 🎉</h2>
+            
+            <div class="mb-8">
+                <div class="text-6xl font-bold text-indigo-600 mb-2" id="final-score">0/15</div>
+                <div class="text-2xl text-gray-600 mb-4" id="percentage">0%</div>
+                <p id="feedback-message" class="text-lg text-gray-700">Feedback visas här</p>
+            </div>
+
+            <button id="restart-btn" class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-3 px-8 rounded-lg transition duration-200 transform hover:scale-105">
+                Börja om
+            </button>
+        </div>
+    </div>
+
+    <script type="module" src="src/main.js"></script>
+</body>
+</html>
