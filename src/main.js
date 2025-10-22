@@ -4,7 +4,7 @@ import {
     nextQuestion, 
     getFinalScore, 
     resetQuiz 
-} from './quiz-app/src/modules/quiz.js';
+} from './modules/quiz.js';
 
 import { 
     renderQuestion, 

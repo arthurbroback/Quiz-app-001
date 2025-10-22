@@ -1,4 +1,4 @@
-import { getCurrentQuestion, getCurrentQuestionNumber, getTotalQuestions, getScore } from './quiz-app/src/modules/quiz.js';
+import { getCurrentQuestion, getCurrentQuestionNumber, getTotalQuestions, getScore } from './quiz.js';
 
 
 //Visa aktuell fråga och svarsalternativ
